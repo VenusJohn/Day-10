@@ -1,0 +1,29 @@
+@FunctionalInterface
+interface StringConcat
+{
+public String con(String a,String b);
+}
+class MyClass
+{
+ void display()
+{
+StringConcat s=(s1,s2)-> s1+s2;
+System.out.println("Ans:" + s.con("Hello...","World"));
+}
+}
+class Myclass2
+{
+    void display(){
+    StringConcat s= (s1,s2) ->"Mr." +s1+s2;
+    System.out.println("Ans:" + s.con("Heloooo","World"));
+}
+}
+class Main{
+    public static void main (String[] args) {
+        MyClass m1=new MyClass();
+        Myclass2 m2=new Myclass2();
+        m1.display();
+        m2.display();
+    }
+    }
+

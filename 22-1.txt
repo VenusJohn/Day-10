@@ -1,0 +1,28 @@
+interface Calculation{
+  public int salcal(int sal);
+  }
+  class Emp implements Calculation
+  {
+   public  int salcal(int sal)
+    {
+      return sal+(sal*50/100);
+    }
+  }
+  class Manager implements Calculation
+  {
+    public int salcal(int sal){
+      return sal+(sal*20/100);
+    }
+  }
+  class Main
+    {
+      public static void main(String args[]){
+        Calculation c;
+        Emp e=new Emp();
+        Manager m=new Manager();
+        c=e;
+        System.out.println("Emp salary:"+ c.salcal(300000));
+        c=m;
+        System.out.println("Manager salary :" + m.salcal(450000));
+      }
+    }

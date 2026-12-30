@@ -1,0 +1,41 @@
+
+interface Addition{
+    int sum(int a,int b);
+}
+interface Subtraction{
+    int diff(int a,int b);
+}
+class Emp implements Addition,Subtraction{
+   public int sum(int a ,int b){
+        return a+b;
+    }
+    public int diff(int a ,int b){
+        return a-b;
+    }
+}
+class Man implements Addition,Subtraction{
+   public int sum(int a ,int b){
+    return a+b+5000;
+   }
+   public int diff(int a ,int b){
+        return a-b-1000;
+    }
+}
+class Main{
+    public static void main(String args[]){
+        Addition a;
+        Subtraction s;
+        Emp e= new Emp();
+        Man m=new Man();
+        a=e;
+        s=e;
+        System.out.println("Emp add:" + e.sum(200,400));
+        System.out.println("Emp diff :" + e.diff(400,250));
+        a=m;
+        s=m;
+        System.out.println("Man add:" + m.sum(2000,400));
+        System.out.println("Man diff :" + m.diff(4400,250));
+    }
+}
+
+
